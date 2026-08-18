@@ -4,7 +4,8 @@ import dotenv from 'dotenv';
 import connectDB from './config/db';
 import promptRoutes from './routes/prompts';
 
-dotenv.config();
+// Keep dotenv override consistent for dev convenience (remove before production)
+dotenv.config({ override: true });
 
 const app = express();
 

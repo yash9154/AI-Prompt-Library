@@ -167,6 +167,15 @@ Navigate to `http://localhost:5173`
 4. Add environment variable:
    - `VITE_API_URL` = `https://your-backend-url.onrender.com/api`
 
+This repository supports a single-repo Vercel deployment: the React frontend is built from `client/` and serverless API functions live under `api/`.
+
+Vercel recommended settings:
+- Build: automatic via `client/package.json` using `@vercel/static-build`
+- Output directory: `client/dist`
+- Ensure `MONGODB_URI` is set in Vercel Project Settings
+
+After deployment the app will be available at `https://<your-project>.vercel.app` and the serverless API at `https://<your-project>.vercel.app/api/prompts`.
+
 ### Backend (Render / Railway)
 
 1. Connect repo to Render/Railway
